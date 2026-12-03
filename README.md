@@ -2,8 +2,7 @@
 
 Building practical software, web applications, and engineering solutions.
 Open to Software Engineering, IT, and Technical Internships / Roles.
-
-[LinkedIn](https://linkedin.com/in/your-profile) • [Email](mailto:your.email@example.com)
+ • limbunungsa@gmail.com
 
 ### Technical Skills
 - **Languages:** C, C++, Python, TypeScript / JavaScript, SQL
