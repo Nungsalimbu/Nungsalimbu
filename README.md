@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Nungsa — Computer Engineering Undergraduate
 
-<!--
-**Nungsalimbu/Nungsalimbu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building practical software, web applications, and engineering solutions.
+Open to Software Engineering, IT, and Technical Internships / Roles.
 
-Here are some ideas to get you started:
+[LinkedIn](https://linkedin.com/in/your-profile) • [Email](mailto:your.email@example.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+- **Languages:** C, C++, Python, TypeScript / JavaScript, SQL
+- **Web & Software:** React, Node.js, REST APIs, Git, Linux
+- **Engineering Foundations:** Computer Networks, Operating Systems, Databases, Hardware/Embedded Basics
+
+### Featured Projects
+- **[middle_orbit](https://github.com/Nungsalimbu/middle_orbit)** — Brief one-line summary of what it does and your key contribution.
+- **[Kewalung_Furniture_udhyog](https://github.com/Nungsalimbu/Kewalung_Furniture_udhyog)** — Brief one-line summary of the system/website built and impact.
