@@ -10,5 +10,5 @@ Open to Software Engineering, IT, and Technical Internships / Roles.
 - **Engineering Foundations:** Computer Networks, Operating Systems, Databases, Hardware/Embedded Basics
 
 ### Featured Projects
-- **[middle_orbit](https://github.com/Nungsalimbu/middle_orbit)** — Brief one-line summary of what it does and your key contribution.
-- **[Kewalung_Furniture_udhyog](https://github.com/Nungsalimbu/Kewalung_Furniture_udhyog)** — Brief one-line summary of the system/website built and impact.
+- **[middle_orbit](https://github.com/Nungsalimbu/middle_orbit)** — Overseas and foreign employment web portal connecting job seekers with international opportunities and application workflows.
+- **[Kewalung_Furniture_udhyog](https://github.com/Nungsalimbu/Kewalung_Furniture_udhyog)** — Online e-commerce platform for browsing, customizing, and ordering handcrafted wooden furniture products.
